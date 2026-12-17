@@ -1,33 +1,115 @@
-body{
-    text-align:center;
-    background-color:black;
+
+/* Common styling */
+* {
+    box-sizing: border-box;
 }
-.btn{
-    height:200px;
-    width:200px;
-    border-radius:20%;
-    border:10px solid white;
-    margin:2.5rem;
+
+body {
+    text-align: center;
+    background-color: black;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    overflow-x: hidden;
 }
-.btn-container{
-    display:flex;
-    justify-content:center;
+
+h1 {
+    color: white;
+    font-size: 32px;
 }
-.yellow{
-    background-color:#f99b45;
+
+h2 {
+    color: white;
+    font-size: 22px;
 }
-.red{
-    background-color:#ea84a3;
+
+/* Button layout */
+.btn-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px auto;
 }
-.green{
-    background-color:#63aac0;
+
+.btn {
+    width: clamp(120px, 18vw, 200px);
+    height: clamp(120px, 18vw, 200px);
+    border-radius: 20%;
+    border: 8px solid white;
+    margin: 0;
+    cursor: pointer;
+    flex-shrink: 0;
 }
-.purple{
-    background-color:#0ae97d;
+
+.yellow {
+    background-color: #f99b45;
 }
-.flash{
-    background-color:white;
+
+.red {
+    background-color: #ea84a3;
 }
-.userFlash{
-    background-color:green;
+
+.green {
+    background-color: #63aac0;
+}
+
+.purple {
+    background-color: #0ae97d;
+}
+
+.flash {
+    background-color: white;
+}
+
+.userFlash {
+    background-color: green;
+}
+
+/* Mobile screens */
+@media (max-width: 600px) {
+    body {
+        padding: 12px 8px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    h2 {
+        font-size: 17px;
+    }
+
+    .btn-container {
+        gap: 12px;
+        max-width: 330px;
+    }
+
+    .btn {
+        width: 38vw;
+        height: 38vw;
+        max-width: 145px;
+        max-height: 145px;
+        min-width: 110px;
+        min-height: 110px;
+        border-width: 6px;
+    }
+}
+
+/* Small mobile screens */
+@media (max-width: 350px) {
+    .btn {
+        width: 125px;
+        height: 125px;
+        min-width: 125px;
+        min-height: 125px;
+    }
+}
+
+/* Laptop and desktop */
+@media (min-width: 601px) {
+    .btn-container {
+        max-width: 700px;
+    }
 }
