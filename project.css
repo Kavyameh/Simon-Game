@@ -1,28 +1,50 @@
 
+/* Main page */
+* {
+    box-sizing: border-box;
+}
+
 body {
     text-align: center;
     background-color: black;
     margin: 0;
-    padding: 20px 10px;
+    padding: 25px 10px;
+    min-height: 100vh;
+    overflow-x: hidden;
 }
 
+/* Headings */
+h1 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+h2 {
+    font-size: 20px;
+    margin: 15px 0 25px;
+}
+
+/* Game blocks */
 .btn-container {
     display: grid;
-    grid-template-columns: repeat(2, 200px);
+    grid-template-columns: repeat(2, 180px);
+    column-gap: 20px;
+    row-gap: 25px;
     justify-content: center;
-    gap: 20px;
+    width: fit-content;
     margin: 25px auto;
 }
 
 .btn {
-    height: 200px;
-    width: 200px;
+    width: 180px;
+    height: 180px;
     border-radius: 20%;
     border: 10px solid white;
     margin: 0;
     cursor: pointer;
 }
 
+/* Original colors */
 .yellow {
     background-color: #f99b45;
 }
@@ -39,6 +61,7 @@ body {
     background-color: #0ae97d;
 }
 
+/* Flash effects */
 .flash {
     background-color: white;
 }
@@ -47,23 +70,10 @@ body {
     background-color: green;
 }
 
-/* Mobile responsive */
+/* Mobile screens */
 @media (max-width: 500px) {
     body {
-        padding: 20px 8px;
-    }
-
-    .btn-container {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        width: min(90vw, 340px);
-        gap: 14px;
-    }
-
-    .btn {
-        width: 100%;
-        height: auto;
-        aspect-ratio: 1 / 1;
-        border-width: 6px;
+        padding: 20px 10px;
     }
 
     h1 {
@@ -73,4 +83,22 @@ body {
     h2 {
         font-size: 17px;
     }
+
+    .btn-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: min(85vw, 300px);
+        gap: 15px;
+        margin: 25px auto;
+    }
+
+    .btn {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        border-width: 6px;
+    }
+    .btn-container {
+    row-gap: 18px;
+    column-gap: 15px;
+}
 }
